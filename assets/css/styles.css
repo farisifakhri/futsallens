@@ -1,0 +1,148 @@
+/* ===== FutsalLens AI — Design Tokens ===== */
+:root {
+  --color-bg-primary: #1e2530;
+  --color-bg-secondary: #252d3a;
+  --color-bg-tertiary: #2e3747;
+  --color-accent: #00aeef;
+  --color-accent-hover: #0099d6;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a0aec0;
+  --color-border: rgba(255,255,255,0.08);
+  --color-success: #48bb78;
+  --color-warning: #f6ad55;
+  --color-danger: #fc8181;
+
+  --font-display: 'Barlow Condensed', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --transition-base: 0.25s ease;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --container-max: 1200px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+h1 { font-size: clamp(2.5rem, 5vw, 4.5rem); }
+h2 { font-size: clamp(1.8rem, 3vw, 2.8rem); font-weight: 700; }
+h3 { font-size: 1.4rem; font-weight: 700; }
+
+p { color: var(--color-text-secondary); }
+
+a { text-decoration: none; color: inherit; }
+
+img, svg { max-width: 100%; display: block; }
+
+/* PENTING: ini yang hilang sebelumnya, bikin navbar jadi bullet list */
+ul, ol { list-style: none; }
+
+button { font-family: inherit; }
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section { padding: 100px 0; }
+.text-accent { color: var(--color-accent); }
+.section-label {
+  display: inline-block;
+  color: var(--color-accent);
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.section-head { text-align:center; max-width:640px; margin:0 auto 56px; }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 32px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: none;
+  transition: all var(--transition-base);
+}
+.btn-primary { background: var(--color-accent); color: #fff; }
+.btn-primary:hover { background: var(--color-accent-hover); transform: translateY(-2px); }
+.btn-outline { background: transparent; border: 1.5px solid var(--color-border); color: var(--color-text-primary); }
+.btn-outline:hover { border-color: var(--color-accent); color: var(--color-accent); }
+.btn-text { background: transparent; color: var(--color-accent); padding: 0; }
+.btn-text:hover { gap: 14px; }
+.btn-sm { padding: 10px 22px; font-size: 0.88rem; }
+.btn-full { width: 100%; justify-content: center; }
+
+/* Card base */
+.card {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-base);
+}
+.card:hover { transform: translateY(-4px); border-color: var(--color-accent); }
+
+/* Scroll-fade-up utility */
+.fade-up { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fade-up.in-view { opacity: 1; transform: translateY(0); }
+
+@media (max-width: 768px) {
+  .section { padding: 64px 0; }
+}
+
+/* NAVBAR */
+.navbar { position:fixed; top:0; left:0; right:0; z-index:100; padding:20px 0; background:transparent; transition: background var(--transition-base), padding var(--transition-base); }
+.navbar.scrolled { background: var(--color-bg-primary); padding:14px 0; box-shadow:0 4px 20px rgba(0,0,0,.3); }
+.navbar-inner { display:flex; align-items:center; justify-content:space-between; }
+.navbar-logo { font-size:1.4rem; font-weight:800; font-family: var(--font-display); }
+.navbar-logo span { color: var(--color-accent); }
+.navbar-links { display:flex; gap:32px; }
+.navbar-links a { font-size:.92rem; font-weight:500; color: var(--color-text-secondary); transition: color var(--transition-base); }
+.navbar-links a:hover { color: var(--color-text-primary); }
+.navbar-actions { display:flex; gap:12px; align-items:center; }
+.navbar-toggle { display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; }
+.navbar-toggle span { width:24px; height:2px; background:#fff; }
+
+/* FOOTER */
+.footer { border-top:1px solid var(--color-border); padding:64px 0 0; }
+.footer-grid { display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:32px; padding-bottom:48px; }
+.footer-col { display:flex; flex-direction:column; gap:12px; }
+.footer-col h3 { font-size:.85rem; letter-spacing:1px; color: var(--color-text-secondary); margin-bottom:6px; }
+.footer-col a { font-size:.9rem; color: var(--color-text-secondary); }
+.footer-col a:hover { color: var(--color-accent); }
+.footer-bottom { border-top:1px solid var(--color-border); padding:20px 0; text-align:center; font-size:.82rem; color: var(--color-text-secondary); }
+
+@media (max-width: 968px) {
+  .navbar-links, .navbar-actions { display:none; }
+  .navbar-toggle { display:flex; }
+  .footer-grid { grid-template-columns:repeat(2,1fr); }
+}
+@media (max-width: 560px) {
+  .footer-grid { grid-template-columns:1fr; }
+}

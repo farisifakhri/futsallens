@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FutsalLens AI — Ubah Video Futsal Menjadi Keunggulan Taktis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/landing.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container navbar-inner">
+    <a href="index.html" class="navbar-logo">FutsalLens<span>AI</span></a>
+    <ul class="navbar-links">
+      <li><a href="#beranda">Beranda</a></li>
+      <li><a href="#fitur">Fitur</a></li>
+      <li><a href="#modul">Modul</a></li>
+      <li><a href="#cara-kerja">Cara Kerja</a></li>
+      <li><a href="#roadmap">Roadmap</a></li>
+      <li><a href="harga.html">Harga</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+    <div class="navbar-actions">
+      <a href="#login" class="btn btn-outline btn-sm">Masuk</a>
+      <a href="#kontak" class="btn btn-primary btn-sm">Hubungi Kami</a>
+    </div>
+    <button class="navbar-toggle" id="navToggle" aria-label="Buka menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="beranda">
+  <div class="hero-bg-pattern"></div>
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <span class="section-label">Sports Analytics SaaS · Indonesia</span>
+      <h1>Ubah Video Futsal<br>Menjadi <span class="text-accent">Keunggulan Taktis</span>.</h1>
+      <p class="hero-subhead">Platform analitik berbasis AI yang mengubah rekaman pertandingan futsal menjadi data taktis, evaluasi wasit, dan profil pemain digital — otomatis, cepat, dan akurat.</p>
+      <div class="hero-cta">
+        <a href="#kontak" class="btn btn-primary">Mulai Sekarang</a>
+        <a href="#modul" class="btn btn-text">Lihat Demo →</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg viewBox="0 0 500 600" class="hero-svg">
+        <defs>
+          <radialGradient id="dotGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#00aeef" stop-opacity="0.9"/>
+            <stop offset="100%" stop-color="#00aeef" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+          <line x1="0" y1="100" x2="500" y2="100"/><line x1="0" y1="200" x2="500" y2="200"/>
+          <line x1="0" y1="300" x2="500" y2="300"/><line x1="0" y1="400" x2="500" y2="400"/>
+          <line x1="0" y1="500" x2="500" y2="500"/><line x1="100" y1="0" x2="100" y2="600"/>
+          <line x1="200" y1="0" x2="200" y2="600"/><line x1="300" y1="0" x2="300" y2="600"/>
+          <line x1="400" y1="0" x2="400" y2="600"/>
+        </g>
+        <rect x="40" y="40" width="420" height="520" fill="none" stroke="#00aeef" stroke-opacity="0.35" stroke-width="2" rx="8"/>
+        <circle cx="250" cy="300" r="70" fill="none" stroke="#00aeef" stroke-opacity="0.35" stroke-width="2"/>
+        <line x1="40" y1="300" x2="460" y2="300" stroke="#00aeef" stroke-opacity="0.35" stroke-width="2"/>
+        <g class="pitch-dot"><circle r="22" fill="url(#dotGlow)"/><circle r="5" fill="#00aeef"/><animateMotion dur="6s" repeatCount="indefinite" path="M150,150 Q250,250 180,400 T150,150"/></g>
+        <g class="pitch-dot"><circle r="22" fill="url(#dotGlow)"/><circle r="5" fill="#00aeef"/><animateMotion dur="8s" repeatCount="indefinite" path="M350,200 Q300,350 380,450 T350,200"/></g>
+        <g class="pitch-dot"><circle r="22" fill="url(#dotGlow)"/><circle r="5" fill="#00aeef"/><animateMotion dur="7s" repeatCount="indefinite" path="M250,500 Q150,400 250,250 T250,500"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<section class="stats-bar">
+  <div class="container stats-grid">
+    <div class="stat-item fade-up"><div class="stat-number" data-count="78" data-suffix="%">0%</div><div class="stat-label">Akurasi Deteksi Awal</div></div>
+    <div class="stat-item fade-up"><div class="stat-number" data-count="5" data-suffix="+">0+</div><div class="stat-label">Video Pertandingan Dianalisis</div></div>
+    <div class="stat-item fade-up"><div class="stat-number" data-count="3" data-suffix="">0</div><div class="stat-label">Modul Platform Terintegrasi</div></div>
+  </div>
+</section>
+
+<!-- CARA KERJA -->
+<section class="section" id="cara-kerja">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="section-label">Pipeline</span>
+      <h2>Cara Kerja</h2>
+      <p>Dari rekaman video mentah hingga insight taktis siap pakai.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot">1</div>
+        <h3>Input Video</h3>
+        <p>Kamera statis, Pixellot, atau upload manual dari perangkat pelatih/wasit.</p>
+      </div>
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot">2</div>
+        <h3>Pre-Processing</h3>
+        <p>Ekstraksi frame, normalisasi resolusi, dan noise reduction otomatis.</p>
+      </div>
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot">3</div>
+        <h3>AI Inference</h3>
+        <p>YOLOv8 mendeteksi bola, pemain, wasit, dan garis lapangan secara real-time.</p>
+      </div>
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot">4</div>
+        <h3>Post-Processing</h3>
+        <p>Player tracking, heatmap, event detection, dan deteksi sinyal tangan wasit.</p>
+      </div>
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot">5</div>
+        <h3>Output Analitik</h3>
+        <p>Laporan, scorecard, dan dashboard interaktif siap diakses tim.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MODUL UTAMA -->
+<section class="section" id="modul" style="background:var(--color-bg-secondary)">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="section-label">Produk</span>
+      <h2>Modul Utama</h2>
+      <p>Tiga modul yang saling terintegrasi untuk ekosistem futsal modern.</p>
+    </div>
+    <div class="modul-grid">
+      <div class="card modul-card fade-up">
+        <div class="modul-icon">⚽</div>
+        <h3>Match Center</h3>
+        <p>Analisis taktis lengkap: heatmap, statistik pemain, dan formasi tim per babak.</p>
+        <a href="prototype/match-center.html" class="btn btn-text">Lihat Demo →</a>
+      </div>
+      <div class="card modul-card fade-up">
+        <div class="modul-icon">🟨</div>
+        <h3>Referee Center</h3>
+        <p>Scorecard evaluasi wasit otomatis, deteksi sinyal tangan, dan review klip insiden.</p>
+        <a href="prototype/referee-center.html" class="btn btn-text">Lihat Demo →</a>
+      </div>
+      <div class="card modul-card fade-up">
+        <div class="modul-icon">🪪</div>
+        <h3>Digital Player Passport</h3>
+        <p>Profil performa pemain digital untuk kebutuhan rekrutmen dan pengembangan talenta.</p>
+        <a href="prototype/player-passport.html" class="btn btn-text">Lihat Demo →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FITUR -->
+<section class="section" id="fitur">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="section-label">Kemampuan Platform</span>
+      <h2>Fitur Utama</h2>
+    </div>
+    <div class="fitur-grid">
+      <div class="fitur-item fade-up"><div class="fitur-icon">🔥</div><h3>Heatmap Pemain</h3></div>
+      <div class="fitur-item fade-up"><div class="fitur-icon">🎯</div><h3>Player Tracking (DeepSORT)</h3></div>
+      <div class="fitur-item fade-up"><div class="fitur-icon">✋</div><h3>Hand Signal Detection</h3></div>
+      <div class="fitur-item fade-up"><div class="fitur-icon">🎬</div><h3>Auto-Clip Engine</h3></div>
+      <div class="fitur-item fade-up"><div class="fitur-icon">📋</div><h3>Referee Scorecard</h3></div>
+      <div class="fitur-item fade-up"><div class="fitur-icon">🧩</div><h3>Formation Analyzer</h3></div>
+      <div class="fitur-item fade-up"><div class="fitur-icon">📊</div><h3>Laporan Mingguan Otomatis</h3></div>
+      <div class="fitur-item fade-up"><div class="fitur-icon">📡</div><h3>Mode Offline-First</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section class="tech-strip">
+  <div class="container">
+    <p class="tech-label">Ditenagai oleh teknologi terdepan</p>
+    <div class="tech-badges">
+      <span>YOLOv8</span><span>DeepSORT</span><span>Python 3.11</span><span>FastAPI</span>
+      <span>React</span><span>PostgreSQL</span><span>Redis</span><span>AWS S3</span><span>Cloudflare</span>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" style="background:var(--color-bg-secondary)">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="section-label">Apa Kata Mereka</span>
+      <h2>Testimoni</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="card testi-card fade-up">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">FutsalLens AI membantu kami melihat pola serangan yang selama ini terlewat saat evaluasi manual. Heatmap-nya sangat membantu sesi briefing tim.</p>
+        <div class="testi-author">
+          <div class="testi-avatar"></div>
+          <div><strong>Rian Pratama</strong><br><span>Pelatih, Akademi Futsal Garuda Muda</span></div>
+        </div>
+      </div>
+      <div class="card testi-card fade-up">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">Scorecard otomatis dari Referee Center bikin proses asesmen wasit jadi jauh lebih objektif dan transparan.</p>
+        <div class="testi-author">
+          <div class="testi-avatar"></div>
+          <div><strong>Bayu Setiawan</strong><br><span>Referee Assessor, PSSI Banten</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG / BERITA -->
+<section class="section" id="blog">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="section-label">Berita</span>
+      <h2>Update terbaru dari FutsalLens</h2>
+      <p>Konten singkat yang membantu tim memahami manfaat analitik futsal—bukan sekadar teknologi.</p>
+    </div>
+
+    <div class="blog-grid">
+      <div class="card blog-card fade-up">
+        <div class="blog-thumb"></div>
+        <span class="blog-date">12 Jun 2026</span>
+        <h3>FutsalLens AI Dipakai untuk Evaluasi Liga Futsal Banten</h3>
+        <p class="blog-excerpt">Heatmap Match Center membantu pelatih membaca pola serangan per babak dan menyusun strategi latihan mingguan.</p>
+        <a href="#" class="btn btn-text">Baca selengkapnya →</a>
+      </div>
+
+      <div class="card blog-card fade-up">
+        <div class="blog-thumb"></div>
+        <span class="blog-date">02 Jun 2026</span>
+        <h3>Referee Center: Scorecard yang Lebih Konsisten</h3>
+        <p class="blog-excerpt">Bagaimana deteksi sinyal tangan dan review klip membantu asesmen lebih objektif & transparan.</p>
+        <a href="#" class="btn btn-text">Baca selengkapnya →</a>
+      </div>
+
+      <div class="card blog-card fade-up">
+        <div class="blog-thumb"></div>
+        <span class="blog-date">25 Mei 2026</span>
+        <h3>Digital Player Passport untuk Rekrutmen & Scouting</h3>
+        <p class="blog-excerpt">Profil performa pemain diringkas dalam metrik yang mudah dipahami oleh klub dan akademi.</p>
+        <a href="#" class="btn btn-text">Baca selengkapnya →</a>
+      </div>
+
+      <div class="card blog-card fade-up">
+        <div class="blog-thumb"></div>
+        <span class="blog-date">10 Mei 2026</span>
+        <h3>Uji Coba YOLOv8: Akurasi Deteksi Capai 78%</h3>
+        <p class="blog-excerpt">Ringkasan pengujian pada beberapa sudut kamera dan dampaknya ke kualitas tracking pemain.</p>
+        <a href="#" class="btn btn-text">Baca selengkapnya →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ROADMAP -->
+<section class="section" id="roadmap" style="background:var(--color-bg-secondary)">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="section-label">Masa Depan</span>
+      <h2>Roadmap</h2>
+    </div>
+    <div class="roadmap-grid">
+      <div class="card roadmap-col fade-up">
+        <h3>Q3 2026</h3><span class="badge badge-segera">Segera</span>
+        <ul><li>Peluncuran Match Center Beta</li><li>Integrasi kamera Pixellot</li></ul>
+      </div>
+      <div class="card roadmap-col fade-up">
+        <h3>Q4 2026</h3><span class="badge badge-beta">Beta</span>
+        <ul><li>Referee Center publik</li><li>Auto-Clip Engine v1</li></ul>
+      </div>
+      <div class="card roadmap-col fade-up">
+        <h3>Q1 2027</h3><span class="badge badge-rencana">Direncanakan</span>
+        <ul><li>Digital Player Passport</li><li>API publik untuk klub</li></ul>
+      </div>
+      <div class="card roadmap-col fade-up">
+        <h3>Q2 2027</h3><span class="badge badge-scaling">Scaling</span>
+        <ul><li>Ekspansi ke liga nasional</li><li>Mode offline-first penuh</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- USE CASE PER ROLE -->
+<section class="section" id="use-case" style="background:var(--color-bg-secondary)">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="section-label">Use case</span>
+      <h2>Analitik yang pas untuk setiap peran</h2>
+      <p>Mulai dari pelatih, penilai wasit, hingga klub—semua mendapat insight yang sama-sama actionable.</p>
+    </div>
+
+    <div class="usecase-grid">
+      <div class="card usecase-card fade-up">
+        <div class="usecase-top">
+          <div class="usecase-emoji">🧠</div>
+          <h3>Pelatih & Akademi</h3>
+        </div>
+        <ul class="usecase-list">
+          <li>Heatmap per babak + pola serangan & transisi</li>
+          <li>Evaluasi formasi berdasarkan event permainan</li>
+          <li>Auto-clip untuk sesi briefing & mentoring pemain</li>
+        </ul>
+      </div>
+
+      <div class="card usecase-card fade-up">
+        <div class="usecase-top">
+          <div class="usecase-emoji">🧾</div>
+          <h3>Asesor Wasit</h3>
+        </div>
+        <ul class="usecase-list">
+          <li>Scorecard evaluasi wasit yang konsisten</li>
+          <li>Deteksi sinyal tangan + review klip insiden</li>
+          <li>Transparansi keputusan untuk audit internal</li>
+        </ul>
+      </div>
+
+      <div class="card usecase-card fade-up">
+        <div class="usecase-top">
+          <div class="usecase-emoji">🪪</div>
+          <h3>Klub, Liga, & Asosiasi</h3>
+        </div>
+        <ul class="usecase-list">
+          <li>Digital Player Passport untuk rekrutmen & scouting</li>
+          <li>Laporan agregat untuk perkembangan liga</li>
+          <li>Integrasi & mode offline-first sesuai kebutuhan</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="section-label">FAQ</span>
+      <h2>Pertanyaan yang paling sering ditanyakan</h2>
+      <p>Jawaban singkat agar tim Anda bisa cepat mulai uji coba.</p>
+    </div>
+
+    <div class="faq-grid">
+      <details class="faq-item fade-up">
+        <summary>Apakah FutsalLens bisa dipakai untuk rekaman dari kamera/ambil manual?</summary>
+        <p>Ya. Anda bisa upload video pertandingan atau menggunakan sumber kamera yang didukung. Sistem akan menjalankan pipeline dari pre-processing sampai output analitik.</p>
+      </details>
+
+      <details class="faq-item fade-up">
+        <summary>Seberapa cepat output analitik keluar?</summary>
+        <p>Waktu proses tergantung durasi video dan mode inferensi. Setelah selesai, Anda akan mendapatkan laporan, scorecard, serta klip highlight yang relevan.</p>
+      </details>
+
+      <details class="faq-item fade-up">
+        <summary>Apakah hasilnya bisa dipakai untuk briefing pemain dan evaluasi wasit?</summary>
+        <p>Bisa. Heatmap, event detection, dan auto-clip membantu briefing tim. Untuk wasit, Referee Center menghasilkan scorecard dan referensi klip insiden.</p>
+      </details>
+
+      <details class="faq-item fade-up">
+        <summary>Bagaimana dengan privasi dan penyimpanan video?</summary>
+        <p>Kami mendesain alur penyimpanan dan akses sesuai kebutuhan organisasi. Kontrol akses, serta kebijakan privasi dapat dibahas saat onboarding.</p>
+      </details>
+
+      <details class="faq-item fade-up">
+        <summary>Apakah ada mode offline-first?</summary>
+        <p>Ya, terutama untuk kebutuhan liga/kompetisi yang ingin mengurangi ketergantungan internet saat proses awal. Detailnya disesuaikan paket.</p>
+      </details>
+
+      <details class="faq-item fade-up">
+        <summary>Bagaimana proses mulai uji coba?</summary>
+        <p>Isi form di bawah. Tim kami akan menghubungi Anda untuk memahami kebutuhan modul, skenario penggunaan, dan menyiapkan jadwal demo singkat.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER / KONTAK -->
+<section class="cta-banner" id="kontak">
+  <div class="container">
+    <div class="contact-wrap">
+      <div class="contact-head">
+        <h2>Siap Membawa Futsal Anda ke Level Berikutnya?</h2>
+        <p class="contact-subhead">Minta demo 15 menit. Tim kami akan bantu pilih modul yang paling relevan untuk kebutuhan pertandingan Anda.</p>
+        <div class="contact-highlights">
+          <span>✅ Demo cepat</span>
+          <span>✅ Rekomendasi modul</span>
+          <span>✅ Data & workflow siap</span>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-grid">
+          <label class="field">
+            <span class="field-label">Nama</span>
+            <input name="nama" type="text" placeholder="Nama Anda" required />
+          </label>
+          <label class="field">
+            <span class="field-label">Peran</span>
+            <select name="peran" required>
+              <option value="" selected disabled>Pilih peran</option>
+              <option>Pelatih / Akademi</option>
+              <option>Asesor Wasit</option>
+              <option>Klub / Liga / Asosiasi</option>
+              <option>Kompetisi / Event Organizer</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field-label">Email</span>
+            <input name="email" type="email" placeholder="nama@instansi.com" required />
+          </label>
+          <label class="field">
+            <span class="field-label">WhatsApp</span>
+            <input name="whatsapp" type="tel" placeholder="08xxxx" required />
+          </label>
+          <label class="field form-full">
+            <span class="field-label">Kebutuhan (opsional)</span>
+            <textarea name="kebutuhan" rows="4" placeholder="Contoh: evaluasi pertandingan liga, briefing pemain, scorecard wasit..."></textarea>
+          </label>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary btn-lg">Kirim Permintaan Demo</button>
+          <p class="form-note">Dengan mengirim form, Anda menyetujui untuk dihubungi tim FutsalLens AI.</p>
+        </div>
+
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <div class="navbar-logo">FutsalLens<span>AI</span></div>
+      <p>Platform analitik futsal berbasis AI untuk Indonesia.</p>
+    </div>
+    <div class="footer-col">
+      <h3>Produk</h3>
+      <a href="prototype/match-center.html">Match Center</a>
+      <a href="prototype/referee-center.html">Referee Center</a>
+      <a href="prototype/player-passport.html">Player Passport</a>
+      <a href="harga.html">Harga</a>
+    </div>
+    <div class="footer-col">
+      <h3>Perusahaan</h3>
+      <a href="#">Tentang Kami</a><a href="#blog">Blog</a><a href="#roadmap">Roadmap</a><a href="#kontak">Kontak</a>
+    </div>
+    <div class="footer-col">
+      <h3>Legal</h3>
+      <a href="#">Kebijakan Privasi</a><a href="#">Syarat Layanan</a><a href="#">Kepatuhan UU PDP 2022</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>&copy; 2026 FutsalLens AI. Seluruh hak cipta dilindungi.</p></div>
+</footer>
+
+<script src="assets/js/landing.js"></script>
+</body>
+</html>

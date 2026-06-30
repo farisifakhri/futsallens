@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harga — FutsalLens AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/pricing.css">
+</head>
+<body>
+
+<!-- NAVBAR (sama seperti landing) -->
+<nav class="navbar scrolled" id="navbar">
+  <div class="container navbar-inner">
+    <a href="index.html" class="navbar-logo">FutsalLens<span>AI</span></a>
+    <ul class="navbar-links">
+      <li><a href="index.html#beranda">Beranda</a></li>
+      <li><a href="index.html#fitur">Fitur</a></li>
+      <li><a href="index.html#modul">Modul</a></li>
+      <li><a href="index.html#cara-kerja">Cara Kerja</a></li>
+      <li><a href="index.html#roadmap">Roadmap</a></li>
+      <li><a href="harga.html" class="active">Harga</a></li>
+      <li><a href="index.html#kontak">Kontak</a></li>
+    </ul>
+    <div class="navbar-actions">
+      <a href="#" class="btn btn-outline btn-sm">Masuk</a>
+      <a href="index.html#kontak" class="btn btn-primary btn-sm">Hubungi Kami</a>
+    </div>
+    <button class="navbar-toggle" id="navToggle"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- PRICING HERO -->
+<section class="pricing-hero">
+  <div class="container">
+    <span class="section-label">Harga</span>
+    <h1>Pilih Paket yang Tepat<br>untuk Tim Anda</h1>
+    <p class="pricing-subhead">Skala sesuai kebutuhan tim — dari akademi kecil hingga federasi liga.</p>
+
+    <div class="billing-toggle">
+      <span class="toggle-label" id="labelMonthly">Bulanan</span>
+      <button class="toggle-switch" id="billingToggle" aria-label="Ganti periode billing">
+        <span class="toggle-knob"></span>
+      </button>
+      <span class="toggle-label" id="labelAnnual">Tahunan <span class="discount-badge">Hemat 20%</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING CARDS -->
+<section class="section pricing-cards-section">
+  <div class="container pricing-cards">
+
+    <div class="card pricing-card">
+      <h3>Akademi Starter</h3>
+      <p class="pricing-target">Untuk akademi kecil & tim amatir</p>
+      <div class="pricing-cta-wrap">
+        <a href="index.html#kontak" class="btn btn-outline btn-full">Hubungi Kami</a>
+      </div>
+      <ul class="pricing-features">
+        <li>✅ 1 Modul (pilih salah satu)</li>
+        <li>✅ Hingga 5 video/bulan</li>
+        <li>✅ Laporan PDF dasar</li>
+        <li>❌ API akses</li>
+        <li>❌ Dukungan prioritas</li>
+      </ul>
+    </div>
+
+    <div class="card pricing-card pricing-popular">
+      <span class="popular-badge">Paling Populer</span>
+      <h3>Pro Club</h3>
+      <p class="pricing-target">Untuk klub semi-profesional & asosiasi</p>
+      <div class="pricing-cta-wrap">
+        <a href="index.html#kontak" class="btn btn-primary btn-full">Hubungi Kami</a>
+      </div>
+      <ul class="pricing-features">
+        <li>✅ 3 Modul lengkap</li>
+        <li>✅ Hingga 30 video/bulan</li>
+        <li>✅ Laporan PDF + Excel</li>
+        <li>✅ API akses terbatas</li>
+        <li>✅ Dukungan prioritas</li>
+      </ul>
+    </div>
+
+    <div class="card pricing-card">
+      <h3>Enterprise</h3>
+      <p class="pricing-target">Untuk liga, federasi & asosiasi daerah</p>
+      <div class="pricing-cta-wrap">
+        <a href="index.html#kontak" class="btn btn-outline btn-full">Hubungi Kami</a>
+      </div>
+      <ul class="pricing-features">
+        <li>✅ 3 Modul + kustomisasi</li>
+        <li>✅ Video unlimited</li>
+        <li>✅ Laporan & integrasi custom</li>
+        <li>✅ API akses penuh</li>
+        <li>✅ Dedicated support 24/7</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURE COMPARISON TABLE -->
+<section class="section" style="background:var(--color-bg-secondary)">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="section-label">Detail</span>
+      <h2>Perbandingan Fitur</h2>
+    </div>
+    <div class="table-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr><th>Fitur</th><th>Akademi Starter</th><th>Pro Club</th><th>Enterprise</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Match Center</td><td>Opsional</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Referee Center</td><td>Opsional</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Digital Player Passport</td><td>Opsional</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Heatmap & Player Tracking</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Hand Signal Detection</td><td>❌</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Auto-Clip Engine</td><td>❌</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Formation Analyzer</td><td>❌</td><td>✅</td><td>✅</td></tr>
+          <tr><td>API Akses</td><td>❌</td><td>Terbatas</td><td>Penuh</td></tr>
+          <tr><td>Mode Offline-First</td><td>❌</td><td>Opsional</td><td>✅</td></tr>
+          <tr><td>Dukungan</td><td>Email</td><td>Prioritas</td><td>Dedicated 24/7</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER (sama seperti landing) -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <div class="navbar-logo">FutsalLens<span>AI</span></div>
+      <p>Platform analitik futsal berbasis AI untuk Indonesia.</p>
+    </div>
+    <div class="footer-col">
+      <h3>Produk</h3>
+      <a href="prototype/match-center.html">Match Center</a>
+      <a href="prototype/referee-center.html">Referee Center</a>
+      <a href="prototype/player-passport.html">Player Passport</a>
+      <a href="harga.html">Harga</a>
+    </div>
+    <div class="footer-col">
+      <h3>Perusahaan</h3>
+      <a href="index.html#blog">Blog</a><a href="index.html#roadmap">Roadmap</a><a href="index.html#kontak">Kontak</a>
+    </div>
+    <div class="footer-col">
+      <h3>Legal</h3>
+      <a href="#">Kebijakan Privasi</a><a href="#">Syarat Layanan</a><a href="#">Kepatuhan UU PDP 2022</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>&copy; 2026 FutsalLens AI. Seluruh hak cipta dilindungi.</p></div>
+</footer>
+
+<script src="assets/js/pricing.js"></script>
+</body>
+</html>

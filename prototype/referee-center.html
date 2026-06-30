@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Referee Center — FutsalLens AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/styles.css">
+<link rel="stylesheet" href="../assets/css/dashboard.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body class="dashboard-body">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <a href="../index.html" class="sidebar-logo">FutsalLens<span>AI</span></a>
+  <nav class="sidebar-nav">
+    <a href="#scorecard" class="sidebar-link active"><span class="icon">📋</span>Scorecard</a>
+    <a href="#sinyal-tangan" class="sidebar-link"><span class="icon">✋</span>Sinyal Tangan</a>
+    <a href="#review-klip" class="sidebar-link"><span class="icon">🎬</span>Review Klip</a>
+    <a href="#riwayat-lisensi" class="sidebar-link"><span class="icon">🎓</span>Riwayat Lisensi</a>
+  </nav>
+  <div class="sidebar-divider"></div>
+  <div class="sidebar-switch">
+    <p class="sidebar-switch-label">Ganti Modul</p>
+    <a href="match-center.html" class="sidebar-link">⚽ Match Center</a>
+    <a href="referee-center.html" class="sidebar-link active">🟨 Referee Center</a>
+    <a href="player-passport.html" class="sidebar-link">🪪 Player Passport</a>
+  </div>
+  <a href="#" class="sidebar-link sidebar-settings">⚙️ Pengaturan</a>
+</aside>
+
+<!-- MAIN -->
+<main class="dashboard-main">
+
+  <div class="topbar">
+    <div class="breadcrumb">Modul / <span>Referee Center</span></div>
+    <div class="topbar-actions">
+      <button class="icon-btn" aria-label="Notifikasi">🔔</button>
+      <div class="user-avatar">FH</div>
+    </div>
+  </div>
+
+  <div class="sticky-tabs" id="stickyTabs">
+    <a href="#scorecard" class="tab-link active">Scorecard</a>
+    <a href="#sinyal-tangan" class="tab-link">Sinyal Tangan</a>
+    <a href="#review-klip" class="tab-link">Review Klip</a>
+    <a href="#riwayat-lisensi" class="tab-link">Riwayat Lisensi</a>
+  </div>
+
+  <!-- SCORECARD -->
+  <section class="dash-section" id="scorecard">
+    <div class="dash-section-head">
+      <h2>Scorecard Evaluasi</h2>
+      <p class="match-meta">Garuda Muda FC <strong>vs</strong> Banten United · 28 Jun 2026 · Wasit: Bayu Setiawan</p>
+    </div>
+
+    <div class="card radar-card">
+      <h3 class="chart-title">Komponen Penilaian</h3>
+      <canvas id="chartRefereeRadar"></canvas>
+      <div class="overall-grade">
+        <span class="overall-label">Nilai Keseluruhan</span>
+        <span class="grade-badge">A-</span>
+      </div>
+    </div>
+
+    <div class="card metrics-card">
+      <div class="metric-row">
+        <span>Akurasi Keputusan <small>(bobot 35%)</small></span>
+        <span><strong>88</strong> <span class="status-badge status-good">Baik</span></span>
+      </div>
+      <div class="metric-row">
+        <span>Ketepatan Sinyal <small>(bobot 25%)</small></span>
+        <span><strong>82</strong> <span class="status-badge status-good">Baik</span></span>
+      </div>
+      <div class="metric-row">
+        <span>Kualitas Posisi <small>(bobot 25%)</small></span>
+        <span><strong>90</strong> <span class="status-badge status-good">Baik</span></span>
+      </div>
+      <div class="metric-row">
+        <span>Manajemen Tempo <small>(bobot 15%)</small></span>
+        <span><strong>68</strong> <span class="status-badge status-warn">Perlu Perbaikan</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SINYAL TANGAN -->
+  <section class="dash-section" id="sinyal-tangan">
+    <div class="dash-section-head">
+      <h2>Deteksi Sinyal Tangan</h2>
+      <p>Evaluasi ketepatan gestur wasit sepanjang pertandingan.</p>
+    </div>
+    <div class="signal-grid">
+      <div class="card signal-card"><div class="signal-icon">👋</div><h3>Kick-in</h3><span class="status-badge status-good">✅ Benar</span></div>
+      <div class="card signal-card"><div class="signal-icon">✋</div><h3>Free Kick Langsung</h3><span class="status-badge status-good">✅ Benar</span></div>
+      <div class="card signal-card"><div class="signal-icon">🤚</div><h3>Free Kick Tidak Langsung</h3><span class="status-badge status-warn">❌ Tidak Sesuai</span></div>
+      <div class="card signal-card"><div class="signal-icon">👆</div><h3>Penalti</h3><span class="status-badge status-good">✅ Benar</span></div>
+      <div class="card signal-card"><div class="signal-icon">🟨</div><h3>Kartu Kuning</h3><span class="status-badge status-good">✅ Benar</span></div>
+      <div class="card signal-card"><div class="signal-icon">🟥</div><h3>Kartu Merah</h3><span class="status-badge status-good">✅ Benar</span></div>
+      <div class="card signal-card"><div class="signal-icon">⏱️</div><h3>Akumulasi Foul</h3><span class="status-badge status-warn">❌ Tidak Sesuai</span></div>
+      <div class="card signal-card"><div class="signal-icon">🥅</div><h3>Gol Sah</h3><span class="status-badge status-good">✅ Benar</span></div>
+      <div class="card signal-card"><div class="signal-icon">🔄</div><h3>Pergantian Pemain</h3><span class="status-badge status-good">✅ Benar</span></div>
+      <div class="card signal-card"><div class="signal-icon">⏸️</div><h3>Time-out</h3><span class="status-badge status-good">✅ Benar</span></div>
+      <div class="card signal-card"><div class="signal-icon">🤾</div><h3>Hand Ball</h3><span class="status-badge status-good">✅ Benar</span></div>
+      <div class="card signal-card"><div class="signal-icon">↩️</div><h3>Lemparan ke Dalam</h3><span class="status-badge status-good">✅ Benar</span></div>
+    </div>
+  </section>
+
+  <!-- REVIEW KLIP -->
+  <section class="dash-section" id="review-klip">
+    <div class="dash-section-head">
+      <h2>Review Klip Insiden</h2>
+      <p>Daftar momen kritis yang perlu ditinjau ulang.</p>
+    </div>
+    <div class="card table-card">
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Waktu</th><th>Jenis Insiden</th><th>Cuplikan</th><th>Aksi</th></tr></thead>
+          <tbody>
+            <tr><td>04:12</td><td>Pelanggaran</td><td><div class="thumb-placeholder"></div></td><td><button class="btn btn-outline btn-sm">Tinjau</button></td></tr>
+            <tr><td>11:45</td><td>Hand Ball</td><td><div class="thumb-placeholder"></div></td><td><button class="btn btn-outline btn-sm">Tinjau</button></td></tr>
+            <tr><td>18:30</td><td>Kartu Kuning</td><td><div class="thumb-placeholder"></div></td><td><button class="btn btn-outline btn-sm">Tinjau</button></td></tr>
+            <tr><td>27:02</td><td>Penalti</td><td><div class="thumb-placeholder"></div></td><td><button class="btn btn-outline btn-sm">Tinjau</button></td></tr>
+            <tr><td>33:18</td><td>Lemparan ke Dalam</td><td><div class="thumb-placeholder"></div></td><td><button class="btn btn-outline btn-sm">Tinjau</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- RIWAYAT LISENSI -->
+  <section class="dash-section" id="riwayat-lisensi">
+    <div class="dash-section-head">
+      <h2>Riwayat Lisensi</h2>
+      <p>Progres jenjang lisensi kewasitan.</p>
+    </div>
+
+    <div class="card license-card">
+      <div class="license-header">
+        <span>Lisensi Saat Ini</span>
+        <span class="license-level">Lisensi C</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" style="width:64%"></div></div>
+      <p class="progress-label">64% menuju Lisensi B — butuh 8 pertandingan lagi dengan rata-rata nilai ≥ 80</p>
+    </div>
+
+    <div class="card table-card">
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Tanggal</th><th>Venue</th><th>Nilai</th><th>Catatan</th></tr></thead>
+          <tbody>
+            <tr><td>28 Jun 2026</td><td>GOR Serpong</td><td>A-</td><td>Manajemen tempo perlu ditingkatkan</td></tr>
+            <tr><td>21 Jun 2026</td><td>GOR Ciputat</td><td>B+</td><td>Sinyal kurang tegas di babak 2</td></tr>
+            <tr><td>14 Jun 2026</td><td>GOR Bintaro</td><td>A</td><td>Performa konsisten</td></tr>
+            <tr><td>07 Jun 2026</td><td>GOR Serpong</td><td>B</td><td>Posisi perlu lebih dekat insiden</td></tr>
+            <tr><td>31 Mei 2026</td><td>GOR BSD</td><td>A-</td><td>Keputusan akurat sepanjang laga</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="../assets/js/dashboard.js"></script>
+<script>
+new Chart(document.getElementById('chartRefereeRadar'), {
+  type: 'radar',
+  data: {
+    labels: ['Akurasi Keputusan', 'Ketepatan Sinyal', 'Kualitas Posisi', 'Manajemen Tempo'],
+    datasets: [{
+      label: 'Nilai Wasit',
+      data: [88, 82, 90, 68],
+      backgroundColor: 'rgba(0,174,239,0.2)',
+      borderColor: '#00aeef',
+      pointBackgroundColor: '#00aeef'
+    }]
+  },
+  options: dashboardRadarOptions()
+});
+</script>
+</body>
+</html>

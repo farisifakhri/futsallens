@@ -1,0 +1,83 @@
+.pricing-hero { padding:160px 0 60px; text-align:center; }
+.pricing-hero h1 { margin:16px auto 16px; }
+.pricing-subhead { max-width:520px; margin:0 auto 40px; }
+
+.billing-toggle { display:flex; align-items:center; justify-content:center; gap:16px; }
+.toggle-label { font-weight:600; font-size:.95rem; color: var(--color-text-secondary); transition: color var(--transition-base); cursor:pointer; }
+.toggle-label.active { color: var(--color-text-primary); }
+.discount-badge { background: rgba(72,187,120,.15); color: var(--color-success); font-size:.72rem; padding:3px 8px; border-radius:10px; margin-left:6px; }
+
+.toggle-switch { width:56px; height:30px; border-radius:20px; background: var(--color-bg-tertiary); border:1px solid var(--color-border); position:relative; cursor:pointer; flex-shrink:0; }
+.toggle-knob { position:absolute; top:3px; left:3px; width:22px; height:22px; border-radius:50%; background: var(--color-accent); transition: transform var(--transition-base); }
+.toggle-switch.is-annual .toggle-knob { transform: translateX(26px); }
+
+/* FIX 2: kasih ruang ekstra di top section supaya badge gak kepotong & gak overlap antar card */
+.pricing-cards-section { padding-top:80px; }
+.pricing-cards {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:28px;
+  align-items:start;
+}
+
+/* FIX 1: overflow visible eksplisit supaya popular-badge gak kepotong */
+.pricing-card {
+  padding:40px 32px;
+  position:relative;
+  overflow:visible;
+}
+.pricing-card h3 { margin-bottom:8px; }
+.pricing-target { font-size:.88rem; margin-bottom:28px; }
+.pricing-cta-wrap { margin-bottom:28px; }
+.btn-full { width:100%; justify-content:center; }
+.pricing-features { display:flex; flex-direction:column; gap:14px; }
+.pricing-features li { font-size:.9rem; color: var(--color-text-secondary); }
+
+/* FIX 2: ganti scale() jadi border + sedikit margin-top negatif, lebih aman di breakpoint tengah */
+.pricing-popular {
+  border-color: var(--color-accent);
+  border-width: 2px;
+  margin-top: -12px;
+  padding-bottom: 52px;
+}
+.popular-badge {
+  position:absolute;
+  top:-14px;
+  left:50%;
+  transform:translateX(-50%);
+  background: var(--color-accent);
+  color:#fff;
+  font-size:.72rem;
+  font-weight:700;
+  padding:6px 16px;
+  border-radius:20px;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+/* FIX 4: sticky first column saat scroll horizontal di mobile */
+.table-wrap { overflow-x:auto; -webkit-overflow-scrolling: touch; }
+.compare-table { width:100%; min-width:560px; border-collapse: collapse; background: var(--color-bg-primary); border-radius: var(--radius-md); overflow:hidden; }
+.compare-table th, .compare-table td { padding:16px 20px; text-align:center; border-bottom:1px solid var(--color-border); font-size:.9rem; }
+.compare-table th { font-family: var(--font-display); font-weight:700; text-transform:uppercase; letter-spacing:.5px; background: var(--color-bg-tertiary); }
+.compare-table tr:last-child td { border-bottom:none; }
+
+.compare-table td:first-child,
+.compare-table th:first-child {
+  text-align:left;
+  color: var(--color-text-primary);
+  font-weight:500;
+  position: sticky;
+  left: 0;
+  background: var(--color-bg-primary);
+  z-index: 1;
+}
+.compare-table th:first-child {
+  background: var(--color-bg-tertiary);
+  z-index: 2;
+}
+
+@media (max-width: 968px) {
+  .pricing-cards { grid-template-columns:1fr; }
+  .pricing-popular { margin-top:0; padding-bottom:40px; }
+}
